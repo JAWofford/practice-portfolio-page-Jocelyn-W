@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jocelyn Wofford Portfolio</title>
+    <!-- All CSS Style should really be in a separate file. But It's been a while since I've done this. -->
+    <style>
+    body{
+        margin: 0;
+        padding: 0;
+    }    
+    header, footer{
+        background-color: #717365;
+        max-width:1000px;
+        font-family: 'Montserrat', sans-serif;
+        color: white;
+        text-align: center;
+        margin: 0;
+        margin-left: 2rem;
+        padding-bottom: 1rem;
+        padding-top: 1rem;
+        
+    }
+       
+    h1 {
+        margin-top: 4px;
+        font-size: 32px ;
+        text-shadow: 2px 2px 0 #3a3a32 ;
+                
+    }
+    
+    h2{
+        margin: 0;
+        font-size: 18px;
+    }   
+    #about {
+        background-color: #3a3a32;
+        display: flex;
+        align-items: flex-start;
+        gap: 2rem;
+        max-width: 1000px;
+        margin: 0;
+        margin-left: 2rem;
+        font-family: 'Inter', system-ui, sans-serif;
+        font-size: 28px;
+        color: #C9c4c0;
+        }
+
+    #about img {
+        width: 500px;
+        height: auto;
+        
+                
+    }
+    #skills{
+        background-color: #3a3a32;
+        max-width: 1000px;
+        margin: 0;
+        margin-left: 2rem;
+        font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    table {
+  table-layout: fixed;
+  width: 80%;
+  margin: 10px auto;
+  border-collapse: collapse;
+  border: 2px solid #717365; /* table outer border */
+  color: #C9c4c0;
+}
+
+th, td {
+  padding: 0.15em;
+  padding-left: 2em;
+  text-align: left
+}
+
+caption{
+    caption-side: bottom;
+}
+footer{
+    padding-top: .5rem;
+}
+
+    </style>
+
+
+</head>
+<body>
+    <header>
+        
+        <h1>Jocelyn Wofford</h1>
+        <h2>Turning complex problems into clear, workable solutions.</h2>
+    </header>
+    <main>
+        
+        <section id="about">
+            <img src="bw-headshot.jpeg">
+            <p><br>I am a former senior programmer/analyst with a strong foundation in 
+                enterprise development and long-term project leadership across education, 
+                nonprofit, and community programs. Currently, I am 
+                sharpening modern full-stack skills through LaunchCode while 
+                applying proven strengths in organization, communication, and execution 
+                to technical projects that require both precision and leadership.</p>
+            
+        </section>
+        <section id="skills">
+<h2 style="color:#C9c4c0; padding: 2rem 0 0 2rem">Skills & Expertise</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Skill / Tool</th>
+            <th>Proficiency</th>
+            <th>Category</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Programming Skills -->
+        <tr>
+            <td>JavaScript</td>
+            <td>Intermediate</td>
+            <td>Programming</td>
+        </tr>
+        <tr>
+            <td>Java</td>
+            <td>Basic</td>
+            <td>Programming</td>
+        </tr>
+        <tr>
+            <td>HTML & CSS</td>
+            <td>Basic</td>
+            <td>Programming</td>
+        </tr>
+        <tr>
+            <td>XML</td>
+            <td>Intermediate</td>
+            <td>Programming</td>
+        </tr>
+
+        <!-- Tools -->
+        <tr>
+            <td>Git / GitHub</td>
+            <td>Basic</td>
+            <td>Tool</td>
+        </tr>
+        <tr>
+            <td>VS Code</td>
+            <td>Intermediate</td>
+            <td>Tool</td>
+        </tr>
+
+        <!-- Project / Leadership Skills -->
+        <tr>
+            <td>Project Management</td>
+            <td>Expert</td>
+            <td>Leadership</td>
+        </tr>
+        <tr>
+            <td>Staff Coordination</td>
+            <td>Advanced</td>
+            <td>Leadership</td>
+        </tr>
+        <tr>
+            <td>Volunteer Management</td>
+            <td>Advanced</td>
+            <td>Leadership</td>
+        </tr>
+        <tr>
+            <td>Marketing & Outreach</td>
+            <td>Intermediate</td>
+            <td>Leadership</td>
+        </tr>
+        <tr>
+            <td>STEM Program Design</td>
+            <td>Advanced</td>
+            <td>Leadership</td>
+        </tr>
+        <caption>Scale: Basic, Intermediate, Advanced, Expert</caption>
+    </tbody>
+</table>
+</section>
+
+    </main>
+<footer>
+    <p>Let's talk! I'd be happy to hear from you.</p>
+    <form action="/submit" method="POST">
+   <label for="name">Name:</label>
+   <input type="text" id="name" name="name">
+
+   <label for="email">email:</label>
+   <input type="email" id="email" name="email">
+<p>
+  <textarea id="message" name="message" rows="5" cols="40" placeholder="Type your message here..."></textarea>
+
+   <button type="submit">Submit</button>
+</form>
+</footer>
+</body>
+</html>
