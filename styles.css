@@ -1,0 +1,114 @@
+ 
+ main {
+  display: flex;
+  gap: 0rem;
+  max-width: 1000px;
+  margin-left: 2rem;
+}
+
+#profile-photo img {
+  width: 400px;
+  height: auto; 
+  display:block; /*prevents small gap under headshot. HTML treats it like text and leaves a gap for descending letter parts.*/
+}
+/* Need to add content-container so background color fills display but content stays confined to current width. */
+
+ .page-section {
+    background-color: #3a3a32;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #C9c4c0;
+    max-width: 1000px;
+    margin: 0;
+    padding: 2px;
+    padding-left: 10px;
+    flex:1;
+}
+
+.hidden {
+  display: none;
+}
+
+    header, footer{
+        background-color: #717365;
+        max-width:1000px;
+        font-family: "Montserrat", "Avenir", "Helvetica Neue", sans-serif;
+        color: white;
+        text-align: center;
+        margin: 0;
+        margin-left: 2rem;
+        padding-bottom: 1rem;
+        padding-top: 1rem;
+        
+    }
+    header{
+    display:flex;
+    justify-content:space-between ;
+    
+ }
+ nav{
+  display: flex;
+  align-items: flex-end; /* aligns items to the right */
+  gap: 2rem; /* space between links */
+  padding-right: 2rem;
+}
+ nav a {
+    font-family: "Montserrat", "Avenir", "Helvetica Neue", sans-serif;
+    color: white;
+    text-decoration: none;
+    font-weight:bold;
+    font-size: 18px;
+ }
+
+ nav a:hover{
+    text-shadow: #ffcc00 1px 0 10px;
+ }
+
+ header h1 {
+    padding-left: 2rem;
+ }
+       
+    h1 {
+        margin-top: 4px;
+        font-size: 32px ;
+        text-shadow: 2px 2px 0 #3a3a32 ;
+                
+    }
+    
+    h2{
+        margin: 0;
+        font-size: 18px;
+    }   
+    #about {
+        font-size: 28px;
+        }
+
+    table {
+  table-layout: fixed;
+  width: 80%;
+  margin: 10px auto;
+  border-collapse: collapse;
+  border: 2px solid #717365; /* table outer border */
+  color: #C9c4c0;
+}
+
+th, td {
+  padding: 0.15em;
+  padding-left: 2em;
+  text-align: left
+}
+
+caption{
+    caption-side: bottom;
+}
+
+form{
+    text-align: center;
+}
+footer{
+    padding-top: .5rem;
+}
+.social-logos{
+    width:40px;
+    height: 40px;
+    padding-right: 2rem;
+}

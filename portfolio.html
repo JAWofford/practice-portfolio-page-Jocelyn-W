@@ -4,99 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jocelyn Wofford Portfolio</title>
-    <!-- All CSS Style should really be in a separate file. But It's been a while since I've done this. -->
-    <style>
-    body{
-        margin: 0;
-        padding: 0;
-    }    
-    header, footer{
-        background-color: #717365;
-        max-width:1000px;
-        font-family: 'Montserrat', sans-serif;
-        color: white;
-        text-align: center;
-        margin: 0;
-        margin-left: 2rem;
-        padding-bottom: 1rem;
-        padding-top: 1rem;
-        
-    }
-       
-    h1 {
-        margin-top: 4px;
-        font-size: 32px ;
-        text-shadow: 2px 2px 0 #3a3a32 ;
-                
-    }
-    
-    h2{
-        margin: 0;
-        font-size: 18px;
-    }   
-    #about {
-        background-color: #3a3a32;
-        display: flex;
-        align-items: flex-start;
-        gap: 2rem;
-        max-width: 1000px;
-        margin: 0;
-        margin-left: 2rem;
-        font-family: 'Inter', system-ui, sans-serif;
-        font-size: 28px;
-        color: #C9c4c0;
-        }
-
-    #about img {
-        width: 500px;
-        height: auto;
-        
-                
-    }
-    #skills{
-        background-color: #3a3a32;
-        max-width: 1000px;
-        margin: 0;
-        margin-left: 2rem;
-        font-family: 'Inter', system-ui, sans-serif;
-    }
-
-    table {
-  table-layout: fixed;
-  width: 80%;
-  margin: 10px auto;
-  border-collapse: collapse;
-  border: 2px solid #717365; /* table outer border */
-  color: #C9c4c0;
-}
-
-th, td {
-  padding: 0.15em;
-  padding-left: 2em;
-  text-align: left
-}
-
-caption{
-    caption-side: bottom;
-}
-footer{
-    padding-top: .5rem;
-}
-
-    </style>
+    <link rel="stylesheet" type="text/css" href="styles.css">
 
 
 </head>
 <body>
     <header>
         
-        <h1>Jocelyn Wofford</h1>
-        <h2>Turning complex problems into clear, workable solutions.</h2>
+        <h1>Jocelyn <br> Wofford</h1>
+        
+   
+    <nav>
+  <a href="#" onclick="showSection('about'); return false;">About Me</a> <!--return false prevents # from reloading page to the top, default behavior-->
+  <a href="#" onclick="showSection('skills'); return false;">Skills</a>
+  <a href="#" onclick="showSection('contact'); return false;">Contact</a>
+  <a href="#" onclick="showSection('Intro'); return false;">Home</a>
+</nav>
+  
+
     </header>
     <main>
+        <div id="profile-photo">
+             <img src="bw-headshot.jpeg" alt="Jocelyn Wofford headshot.">
+        </div>
+        <section id="Intro" class="page-section">
+           <h1><span style="color: #6a6174;">Hello  </span>I'm Jocelyn Wofford</h1> 
+           <h2>Aspiring Web Developer</h2>
+           <h3>Turning complex problems into clear, workable solutions.</h3>   
+        </section>
         
-        <section id="about">
-            <img src="bw-headshot.jpeg">
+        <section id="about" class="page-section hidden">
+           
             <p><br>I am a former senior programmer/analyst with a strong foundation in 
                 enterprise development and long-term project leadership across education, 
                 nonprofit, and community programs. Currently, I am 
@@ -105,7 +43,8 @@ footer{
                 to technical projects that require both precision and leadership.</p>
             
         </section>
-        <section id="skills">
+
+        <section id="skills" class="page-section hidden">
 <h2 style="color:#C9c4c0; padding: 2rem 0 0 2rem">Skills & Expertise</h2>
 <table>
     <thead>
@@ -181,9 +120,8 @@ footer{
 </table>
 </section>
 
-    </main>
-<footer>
-    <p>Let's talk! I'd be happy to hear from you.</p>
+<section id="contact" class="page-section hidden">
+     <p><h2>Let's talk! I'd be happy to hear from you.</h2></p>
     <form action="/submit" method="POST">
    <label for="name">Name:</label>
    <input type="text" id="name" name="name">
@@ -195,6 +133,22 @@ footer{
 
    <button type="submit">Submit</button>
 </form>
+</section>
+    </main>
+    
+<footer>
+    <a href="https://github.com/JAWofford"><img class="social-logos" src="github-mark-white.png" alt="github logo"></a>
+    <img class="social-logos" src="InBug-White.png" alt="Linked In logo">
 </footer>
+<!--Navigation Toggle-->
+<script>
+function showSection(sectionId) {
+  // Hide all sections by adding 'hidden' to the class list
+  document.querySelectorAll('.page-section').forEach(s => s.classList.add('hidden'));
+  
+  // Show the selected section by removing 'hidden' from the class list of the one section passed as a function argument.
+  document.getElementById(sectionId).classList.remove('hidden');
+}
+</script>
 </body>
 </html>
